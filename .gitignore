@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+*.pyc
+app/ml/model.joblib
+app/ml/encoder.joblib
+app/ml/symptoms_list.joblib
+Training.csv
+Testing.csv
